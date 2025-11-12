@@ -1,0 +1,56 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reel Journal — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="container main-content">
+<section class="hero my-4">
+  <div class="row align-items-center">
+    <div class="col-md-7">
+      <h1>Keep track of what you watch</h1>
+      <p class="lead">Rate, reflect and rediscover your favorite movies — your personal Reel Journal.</p>
+      <a href="add.html" class="btn btn-primary">Add a Movie</a>
+    </div>
+    <div class="col-md-5 text-center hero-image">
+      <img src="img/hero-film.jpg" alt="film" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="latest my-5">
+  <h2>Latest additions</h2>
+  <div id="latestCards" class="row g-3 mt-2"></div>
+  <p id="noLatest" class="text-muted mt-3" style="display:none;">No movies yet — add your first film!</p>
+</section>
+
+<section class="gallery my-5">
+  <h2>Poster gallery</h2>
+  <div class="filters mb-3">
+    <button class="btn btn-sm btn-outline-light filter-btn active" data-cat="all">All</button>
+    <button class="btn btn-sm btn-outline-light filter-btn" data-cat="Drama">Drama</button>
+    <button class="btn btn-sm btn-outline-light filter-btn" data-cat="Sci-Fi">Sci-Fi</button>
+    <button class="btn btn-sm btn-outline-light filter-btn" data-cat="Thriller">Thriller</button>
+    <button class="btn btn-sm btn-outline-light filter-btn" data-cat="Action">Action</button>
+  </div>
+  <div id="posterGrid" class="row g-3"></div>
+</section>
+</main>
+  <div id="site-footer"></div>
+
+  <div id="lightbox" class="lightbox" style="display:none;">
+    <button class="lb-close">&times;</button>
+    <img id="lbImage" src="" alt="large poster">
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
